@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: business --default;
+  root: ":root";
+  logs: true;
+}
+
+//Your other favorites are:
+    // dark
+    // corporate
+    // wireframe
+    // emerald
+    // lofi
